@@ -53,3 +53,13 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# InternTrack generated data
+*.dat
+temp.dat
+
+# VS Code settings
+.vscode/
+
+# Windows system files
+Thumbs.db
